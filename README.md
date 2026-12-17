@@ -22,7 +22,7 @@ outside your team.
 ## 2. Add the package in Xcode
 
 1. **File → Add Package Dependencies…**
-2. Enter `https://github.com/whiterabbitgroup/laced-sdk-ios`
+2. Enter `https://github.com/lacedgolf/laced-sdk-ios`
 3. Choose a version (we recommend **Exact Version** while the SDK is 0.x) and click **Add Package**.
 4. Add the **LacedSDK** library to your app target.
 
